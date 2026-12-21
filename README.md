@@ -4,8 +4,6 @@ This repository provides the PyTorch implementation of our proposed multispectra
 
 The framework consists of three main components: CSS-MUNet, the Dual-Evidence Base–Innovation Predictor, and Reconstruction-Error-Guided Residual Latent Refinement (RE-RLR).
 
-The repository includes the model implementation, training scripts, and evaluation scripts for WorldView-3 (8-band) and Sentinel-2 (12-band) multispectral images.
+## Datasets
 
-The processed training, validation, and test datasets used in our experiments are available.
-
-For further details, please refer to our paper.
+The processed datasets, including the training, validation, and test splits, are available below at [Baidu Netdisk](https://pan.baidu.com/s/1ah6XnD59-tifFzMsfVQeUQ?pwd=qrkw) (Extraction code: `qrkw`).
