@@ -1,0 +1,7 @@
+torch==1.13.1
+compressai==1.1.5
+einops>=0.7.0
+numpy>=2.0.0
+pytorch-msssim>=1.0.0
+mamba-ssm>=2.2.0
+tifffile>=2023.7.10
